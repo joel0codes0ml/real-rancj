@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  
+  --color-forest: #0D3C75; /* Premium corporate deep blue */
+  --color-forest-light: #1E60B2; /* Vibrant accent blue */
+  --color-forest-dark: #071F3F; /* Elegant midnight/navy blue */
+  
+  --color-gold: #1E60B2; /* Beautiful royal blue accent */
+  --color-gold-light: #3B82F6; /* Energetic active blue */
+  --color-gold-dark: #1E40AF; /* Dark sapphire blue */
+  
+  --color-cream: #FFFFFF; /* High contrast clean white */
+  --color-cream-dark: #F8FAFC; /* Soft, modern slate-gray white */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  color: #1F2937;
+}
+
+.font-heading {
+  font-family: var(--font-serif);
+}

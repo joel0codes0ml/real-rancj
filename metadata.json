@@ -1,0 +1,6 @@
+{
+  "name": "Real Ranch Properties",
+  "description": "A premium, trustworthy real estate agency in Nairobi, Kenya, helping clients find homes, plots, and investment opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
